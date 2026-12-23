@@ -1,0 +1,21 @@
+name: CrynaBounty
+version: 1.0.0
+main: dev.cryna.bounty.CrynaBounty
+api-version: '1.21.5'
+softdepend: [Vault, PlaceholderAPI, LuckPerms]
+authors: [CrynaDev]
+description: A configurable bounty system with menus, history, MiniMessage and placeholders.
+commands:
+  bounty:
+    description: Open and manage the bounty system.
+    usage: /bounty [menu|add|set|remove|top|history|admin|reload|help]
+    aliases: [bounties, hunt]
+permissions:
+  crynabounty.use:
+    default: true
+  crynabounty.place:
+    default: true
+  crynabounty.admin:
+    default: op
+  crynabounty.reload:
+    default: op

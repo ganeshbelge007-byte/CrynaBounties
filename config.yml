@@ -1,0 +1,78 @@
+settings:
+  currency-symbol: "$"
+  minimum-bounty: 10.0
+  maximum-bounty: 1000000.0
+  prevent-self-bounty: true
+  prevent-bounty-on-vanished: true
+  claim-on-player-kill: true
+  gui-title: "<gradient:#00c6ff:#0072ff><bold>BOUNTY BOARD</bold></gradient>"
+  gui-size: 54
+  history-limit: 10
+
+titles:
+  enabled: true
+  fade-in: 10
+  stay: 50
+  fade-out: 10
+  placed:
+    title: "<gradient:#ffd700:#ff8c00><bold>BOUNTY PLACED!</bold></gradient>"
+    subtitle: "<white>You placed <gold><amount></gold> on <yellow><target></yellow>"
+  received:
+    title: "<red><bold>YOU ARE WANTED!</bold></red>"
+    subtitle: "<gray>A bounty of <gold><amount></gold> was placed on you."
+
+sounds:
+  enabled: true
+  placed: ENTITY_EXPERIENCE_ORB_PICKUP
+  claimed: ENTITY_PLAYER_LEVELUP
+
+menus:
+  bounty:
+    title: "<dark_gray><bold>Bounty Board</bold>"
+    size: 54
+    filler: BLACK_STAINED_GLASS_PANE
+    previous-slot: 45
+    next-slot: 53
+    info-slot: 49
+  confirm:
+    title: "<dark_gray><bold>Confirm Bounty</bold>"
+    size: 27
+    confirm-slot: 11
+    cancel-slot: 15
+  admin:
+    title: "<dark_red><bold>Bounty Admin</bold>"
+    size: 27
+
+messages:
+  prefix: "<dark_gray>[<aqua>CrynaBounty</aqua>]</dark_gray> "
+  no-permission: "<red>You do not have permission."
+  players-only: "<red>This command can only be used in-game."
+  usage: "<gray>Usage: <yellow>/bounty help"
+  player-not-found: "<red>That player could not be found."
+  invalid-amount: "<red>Please enter a valid positive amount."
+  minimum: "<red>Minimum bounty is <amount>."
+  maximum: "<red>Maximum bounty is <amount>."
+  self: "<red>You cannot place a bounty on yourself."
+  economy-missing: "<red>Vault economy was not found. Install Vault and an economy plugin."
+  not-enough-money: "<red>You do not have enough money."
+  bounty-added: "<green>You added <amount> to <target>'s bounty."
+  bounty-updated: "<green>Admin updated <target>'s bounty to <amount>."
+  bounty-removed: "<yellow>Removed <target>'s bounty."
+  no-bounty: "<red>That player does not have an active bounty."
+  bounty-claimed: "<green>You claimed <amount> for eliminating <target>."
+  target-killed: "<red>Your bounty was claimed by <killer>."
+  reload: "<green>Configuration reloaded."
+  confirm: "<yellow>Confirm placing <amount> on <target>?"
+  cancelled: "<gray>Bounty placement cancelled."
+  history-empty: "<gray>No bounty history found."
+  top-empty: "<gray>No active bounties."
+  help: |
+    <aqua><bold>CrynaBounty Commands</bold>
+    <yellow>/bounty</yellow> <gray>- Open bounty board
+    <yellow>/bounty add <player> <amount></yellow> <gray>- Place a bounty
+    <yellow>/bounty top</yellow> <gray>- Show highest bounties
+    <yellow>/bounty history</yellow> <gray>- View recent history
+    <yellow>/bounty set <player> <amount></yellow> <gray>- Admin set
+    <yellow>/bounty remove <player></yellow> <gray>- Admin remove
+    <yellow>/bounty admin</yellow> <gray>- Admin menu
+    <yellow>/bounty reload</yellow> <gray>- Reload configuration
